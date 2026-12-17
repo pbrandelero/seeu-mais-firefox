@@ -9,11 +9,11 @@ acontece em outro lugar.
 
 Abra esta página **no Firefox** (versão 140 ou mais nova) e clique:
 
-**[Instalar o SEEU+ 1.5.16](https://pbrandelero.github.io/seeu-mais-firefox/seeu-mais-1.5.16.xpi)**
+**[Instalar o SEEU+ 1.5.17](https://pbrandelero.github.io/seeu-mais-firefox/seeu-mais-1.5.17.xpi)**
 
 O Firefox pergunta se este site pode instalar extensões — permita — e
 depois pede para adicionar o SEEU+. Daí em diante a extensão se atualiza
 sozinha, cerca de uma vez por dia (ou em `about:addons` → engrenagem →
 Procurar atualizações).
 
-Versão atual: **1.5.16**.
+Versão atual: **1.5.17**.

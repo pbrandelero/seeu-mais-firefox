@@ -21,6 +21,11 @@
           "version": "1.5.17",
           "update_link": "https://pbrandelero.github.io/seeu-mais-firefox/seeu-mais-1.5.17.xpi",
           "update_hash": "sha256:a79c9ce1ceacef5cc76cd96c77fc99124300990aeb4f2c3e5bc8fea76f60aba4"
+        },
+        {
+          "version": "1.5.18",
+          "update_link": "https://pbrandelero.github.io/seeu-mais-firefox/seeu-mais-1.5.18.xpi",
+          "update_hash": "sha256:cb74ee162c1f044e37a379d2f90a84054c1a131afb6bf7b63011cb88df90ae6f"
         }
       ]
     }
